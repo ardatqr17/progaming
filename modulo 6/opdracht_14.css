@@ -1,0 +1,288 @@
+:root {
+  color-scheme: light;
+  --ink: #192b3a;
+  --muted: #6d7d89;
+  --line: #e4e9ed;
+  --teal: #176d68;
+  --mint: #e7f4ef;
+  --cream: #f7f7f2;
+  --gold: #f3e7b6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+
+.eyebrow {
+  color: var(--teal);
+  font-weight: 750;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-size: .76rem;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  margin: .35rem 0 .4rem;
+  letter-spacing: -.04em;
+}
+
+.intro {
+  margin: 0;
+  color: var(--muted);
+  max-width: 620px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 32px 0 24px;
+}
+
+.stat {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.stat span {
+  color: var(--muted);
+  font-size: .84rem;
+}
+
+.stat strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-top: 5px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 28px 0 12px;
+}
+
+h2 {
+  font: 500 1.55rem Georgia, serif;
+  margin: 0;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #425462;
+  font-size: .9rem;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--teal);
+  width: 17px;
+  height: 17px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 730px;
+}
+
+th {
+  text-align: left;
+  color: var(--muted);
+  font-size: .73rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 14px 16px;
+  background: #fbfcfc;
+  border-bottom: 1px solid var(--line);
+}
+
+td {
+  padding: 15px 16px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+tbody tr.best {
+  background: #fffbee;
+}
+
+.rank {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.student {
+  font-weight: 700;
+}
+
+.best-tag {
+  display: inline-block;
+  margin-left: 8px;
+  border-radius: 99px;
+  padding: 2px 8px;
+  background: var(--gold);
+  color: #725b12;
+  font-size: .68rem;
+  font-weight: 750;
+  vertical-align: 2px;
+}
+
+.grades {
+  color: #526572;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.average {
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.pass {
+  background: var(--mint);
+  color: #27664c;
+}
+
+.fail {
+  background: #fce9e5;
+  color: #a24637;
+}
+
+.below {
+  margin: 12px 2px 0;
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.panel {
+  margin-top: 30px;
+  background: #eef4f1;
+  border-radius: 14px;
+  padding: 20px 22px;
+}
+
+.panel h2 {
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.panel p {
+  color: #61716d;
+  font-size: .9rem;
+  margin: 0 0 15px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: end;
+}
+
+label.field {
+  display: grid;
+  gap: 5px;
+  font-size: .78rem;
+  color: #52645f;
+  font-weight: 650;
+}
+
+select,
+input[type="number"] {
+  border: 1px solid #d5dfda;
+  border-radius: 8px;
+  background: white;
+  padding: 10px 12px;
+  color: var(--ink);
+  font: inherit;
+  min-width: 155px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  background: var(--teal);
+  color: white;
+  padding: 11px 16px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #105751;
+}
+
+#message {
+  color: var(--teal);
+  font-size: .85rem;
+  margin: 12px 0 0;
+  min-height: 1.2em;
+}
+
+@media (max-width: 620px) {
+  main {
+    padding: 32px 16px 48px;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .stat {
+    padding: 13px;
+  }
+
+  .stat strong {
+    font-size: 1.6rem;
+  }
+
+  .stat span {
+    font-size: .76rem;
+  }
+}
