@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Begroeting</title>
+</head>
+<body>
+  <h1>Maak kennis</h1>
+  <p>Klik op de knop en beantwoord de vragen.</p>
+  <button type="button" id="begroet-knop">Start begroeting</button>
+
+  <script>
+    document.getElementById('begroet-knop').addEventListener('click', function () {
+      const naam = prompt('Wat is je naam?');
+      if (naam === null) return;
+
+      const leeftijd = prompt('Hoe oud ben je?');
+      if (leeftijd === null) return;
+
+      alert(`Hallo ${naam}, je bent ${leeftijd} jaar oud!`);
+    });
+  </script>
+</body>
+</html>

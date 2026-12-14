@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Favoriete dier</title>
+</head>
+<body>
+  <h1>Favoriete dier</h1>
+  <button type="button" id="vraag-knop">Kies je favoriete dier</button>
+
+  <script>
+    document.getElementById('vraag-knop').addEventListener('click', function () {
+      const dier = prompt('Wat is jouw favoriete dier?');
+      if (dier === null) return;
+
+      if (dier.toLowerCase() === 'hond') {
+        alert('Dat is ook mijn favoriet!');
+      } else {
+        alert('Leuk! Ik hou meer van honden.');
+      }
+    });
+  </script>
+</body>
+</html>

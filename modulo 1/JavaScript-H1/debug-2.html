@@ -1,0 +1,16 @@
+<button onclick="berekenLeeftijd()">Bereken</button>
+
+<script>
+  function berekenLeeftijd() {
+    // Fout 1: het afsluitende aanhalingsteken na het vraagteken ontbrak.
+    let geboortejaar = prompt("In welk jaar ben je geboren?");
+    let huidigJaar = new Date().getFullYear();
+
+    // Fout 2: leeftijdd was anders gespeld dan leeftijd.
+    let leeftijd = huidigJaar - geboortejaar;
+
+    // Fout 3: consol was verkeerd gespeld; het moet console.log() zijn.
+    console.log("Debug: leeftijd =", leeftijd);
+    alert("Je bent ongeveer " + leeftijd + " jaar oud!");
+  }
+</script>

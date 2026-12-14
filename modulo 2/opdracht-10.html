@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Opdracht 10 – prompt en datatype</title>
+</head>
+<body>
+  <h1>Opdracht 10: prompt en datatype</h1>
+
+  <script>
+    const invoer = prompt("Voer iets in:");
+
+    const type = typeof(invoer);
+    alert(`Je hebt een ${type} ingevoerd`);
+
+   
+    if (invoer !== null) {
+      const getal = Number(invoer);
+      alert(`Omgezet naar een getal: ${getal} (type: ${typeof(getal)})`);
+    }
+  </script>
+</body>
+</html>

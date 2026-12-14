@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <title>Hoger of Lager</title>
+</head>
+<body>
+  <h1>Hoger of Lager</h1>
+  <p>Raad het geheime getal tussen 1 en 100!</p>
+
+  <script>
+    let geheim = Math.floor(Math.random() * 100) + 1;
+    let geraden = false;
+    let pogingen = 0;
+
+    while (!geraden) {
+      let gok = Number(prompt("Raad een getal van 1 t/m 100:"));
+      pogingen++;
+
+      if (gok > geheim) {
+        alert("Te hoog!");
+      } else if (gok < geheim) {
+        alert("Te laag!");
+      } else {
+        geraden = true;
+        alert(`Gefeliciteerd! Je had ${pogingen} pogingen nodig.`);
+      }
+    }
+  </script>
+</body>
+</html>

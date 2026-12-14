@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <title>Rapport</title>
+</head>
+<body>
+  <h1>Rapport</h1>
+  <div id="rapport"></div>
+
+  <script>
+    const vakken = ["Wiskunde", "Nederlands", "Engels", "Programmeren"];
+    const cijfers = {};
+
+    for (const vak of vakken) {
+      let cijfer;
+
+      do {
+        const invoer = prompt(`Voer het cijfer voor ${vak} in (1.0–10.0):`);
+        cijfer = Number(invoer);
+
+        if (invoer === null) {
+          document.getElementById("rapport").textContent =
+            "Invoer geannuleerd. Het rapport is niet gemaakt.";
+          throw new Error("Invoer geannuleerd");
+        }
+
+        if (!Number.isFinite(cijfer) || cijfer < 1 || cijfer > 10) {
+          alert("Vul een geldig cijfer in tussen 1.0 en 10.0.");
+        }
+      } while (!Number.isFinite(cijfer) || cijfer < 1 || cijfer > 10);
+
+      cijfers[vak] = cijfer;
+    }
+
+    function beoordeling(cijfer) {
+        if (cijfer >= 9) return "Uitstekend";
+        if (cijfer >= 7) return "Goed";
+        if (cijfer >= 6) return "Voldoende";
+        if (cijfer >= 5) return "Matig";
+        return "Onvoldoende";
+      }
+
+    const lijstCijfers = Object.values(cijfers);
+    const gemiddelde =
+      lijstCijfers.reduce((som, cijfer) => som + cijfer, 0) /
+      lijstCijfers.length;
+
+    const geslaagd = gemiddelde >= 5.5;
+
+    let html = "<ul>";
+
+    for (const vak of vakken) {
+      html += `<li>${vak}: ${cijfers[vak].toFixed(1)} — ${beoordeling(cijfers[vak])}</li>`;
+    }
+
+    html += "</ul>";
+    html += `<p>Gemiddelde: ${gemiddelde.toFixed(1)}</p>`;
+    html += `<h2>${geslaagd ? "Geslaagd" : "Gezakt"}</h2>`;
+
+    document.getElementById("rapport").innerHTML = html;
+  </script>
+</body>
+</html>

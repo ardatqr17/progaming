@@ -1,0 +1,11 @@
+<button onclick="begroeting()">Klik mij</button>
+
+<script>
+  // Fout 1: na begroeting ontbrak het sluithaakje ).
+  function begroeting() {
+    // Fout 2: na het vraagteken ontbrak het afsluitende aanhalingsteken.
+    let naam = prompt("Wat is je naam?");
+    // Fout 3: na naam ontbrak het sluithaakje van alert().
+    alert("Hallo " + naam);
+  }
+</script>
